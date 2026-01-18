@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="osobni porfolio studenta zamerene na splneni pololetni prace obsahujici informace o autoru a zpetnou vazbu">
+    <meta name="keywords" content="web, portfolio, project, html, css, tvorba webu">
+    <title>Osobni portfolio. Pololetní práce</title>
+     <link rel="stylesheet" href="styly.css">
+</head>
+<body>
+    <header>
+        <button class="menu-toggle">☰</button>
+        <nav>
+            <ul>
+                <li><a href="omne.html">O mně</a></li>
+                <li><a href="dovednosti.html">Dovednosti</a></li>
+                <li><a href="galerie.html">Galerie</a></li>
+                <li><a href="formular.html">Formular</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+    <section id="formular">
+        <br><br>
+        <h1>Napište mi</h1>
+        <div id="form-container">
+            <form action="https://getform.io/f/bejvyjga" method="POST">
+
+                <div class="form-group">
+                    <label for="name">Jméno</label> <br>
+                    <input type="text" id="name" name="name" placeholder="Vaše jméno" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail</label> <br>
+                    <input type="email" id="email" name="email" placeholder="@gmail.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="msg">Zpráva</label> <br>
+                    <textarea id="msg" name="msg" rows="5" placeholder="Napište svou zprávu..." required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="age">Věk</label>
+                    <input type="number" id="age" name="age" min="10" max="100">
+                </div>
+                <div class="form-group">
+                    <label for="date">Datum návštěvy</label>
+                    <input type="date" id="date" name="date">
+                </div>
+                <div class="form-group">
+                    <label>libí se vam můj web?<input type="checkbox"></label><br>
+                </div>
+                <div class="form-group">
+                    <label>Jak jste se o webu dozvěděli?</label><br>
+                    <label>Ve škole<input type="radio" name="source" value="school"></label><br>
+                    <label>Na internetu<input type="radio" name="source" value="internet"></label><br>
+                    <label>Od známých<input type="radio" name="source" value="friend"></label>
+                </div>
+                <div class="form-group">
+                    <label for="reason">Důvod kontaktu</label> <br>
+                    <select id="reason" name="reason">
+                        <option value="">Vyberte možnost</option>
+                        <option value="feedback">Zpětná vazba</option>
+                        <option value="question">Dotaz</option>
+                        <option value="collaboration">Spolupráce</option>
+                    </select>
+                </div>
+                <button type="submit">Odeslat</button>
+            </form>
+        </div>
+    </section>
+    </main>
+
+    <footer>
+        <div>
+            <p>&copy; pololetní projekt 2025 Mariia Dzyhovska</p>
+            <div class="footer-links">
+                <a href="omne.html">O mně</a>
+                <a href="dovednosti.html">Dovednosti</a>
+                <a href="galerie.html">Galerie</a>
+                <a href="formular.html">Formular</a>
+                <a href="kontakt.html">Kontakt</a>
+                
+            </div>
+            <div>
+                <a href="https://www.instagram.com/mariich.k/?igsh=ajhrZHNpeHJqMmt5#" target="_blank">IG</a>
+                <a href="https://www.linkedin.com/in/mariia-dzyhovska-1a6b003a2/" target="_blank">LI</a>
+                <a href="" target="_blank">F</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
